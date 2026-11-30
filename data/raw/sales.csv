@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,product,quantity,unit_price,region
+2001,2026-02-01,C101,Keyboard,2,899.00,South
+2002,2026-02-01,C102,Mouse,1,499.00,West
+2003,2026-02-02,C103,Monitor,1,8999.00,North
+2004,2026-02-03,C101,Headset,1,1299.00,South
+2005,2026-02-04,C104,Keyboard,1,899.00,East
